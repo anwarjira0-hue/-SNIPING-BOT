@@ -1,0 +1,118 @@
+package com.example.ui.localization
+
+import com.example.model.AppLanguage
+
+data class UiStrings(
+    val appTitle: String,
+    val demoBadge: String,
+    val realDisabledBadge: String,
+    val navDashboard: String,
+    val navChart: String,
+    val navSignals: String,
+    val navHistory: String,
+    val navSettings: String,
+    val balance: String,
+    val equity: String,
+    val dailyPnl: String,
+    val totalProfit: String,
+    val openTrades: String,
+    val winRate: String,
+    val marketStatus: String,
+    val connectionLive: String,
+    val connectionSyncing: String,
+    val connectionOffline: String,
+    val autoTrading: String,
+    val manualBuy: String,
+    val manualSell: String,
+    val closeAll: String,
+    val emergencyStop: String,
+    val lotSize: String,
+    val customLot: String,
+    val entryPrice: String,
+    val stopLoss: String,
+    val takeProfit: String,
+    val riskReward: String,
+    val confidence: String,
+    val disclaimer: String,
+    val aiFirebaseNotice: String,
+    val brokerNotice: String
+)
+
+object AppStrings {
+    private val english = UiStrings(
+        appTitle = "AI SCALPING BOT",
+        demoBadge = "DEMO SIMULATOR • VIRTUAL FUNDS",
+        realDisabledBadge = "REAL TRADING DISABLED — NO BROKER API",
+        navDashboard = "Desk",
+        navChart = "Chart",
+        navSignals = "AI Signal",
+        navHistory = "History",
+        navSettings = "Settings",
+        balance = "Balance",
+        equity = "Equity",
+        dailyPnl = "Daily P/L",
+        totalProfit = "Total Profit",
+        openTrades = "Open Trades",
+        winRate = "Win Rate",
+        marketStatus = "Market",
+        connectionLive = "LIVE FEED",
+        connectionSyncing = "SYNCING",
+        connectionOffline = "OFFLINE",
+        autoTrading = "Auto Trading",
+        manualBuy = "BUY",
+        manualSell = "SELL",
+        closeAll = "Close All",
+        emergencyStop = "EMERGENCY STOP",
+        lotSize = "Lot Size",
+        customLot = "Custom Lot",
+        entryPrice = "Entry",
+        stopLoss = "Stop Loss",
+        takeProfit = "Take Profit",
+        riskReward = "Risk / Reward",
+        confidence = "Confidence",
+        disclaimer = "Quantitative analysis only. No accuracy or profit guarantees.",
+        aiFirebaseNotice = "AI cloud narrative uses local sample mode (Firebase AI Logic not enabled). All indicators are calculated live.",
+        brokerNotice = "Real trading stays disabled until a documented broker API is connected via a secure backend server."
+    )
+
+    private val afaanOromo = UiStrings(
+        appTitle = "AI SCALPING BOT",
+        demoBadge = "SHAAKALA DEMO • MAALLAQAA YAALII",
+        realDisabledBadge = "DALDAALA DHUGAA CUFFAA — BROKER API HIN JIRU",
+        navDashboard = "Gabatee",
+        navChart = "Chaartii",
+        navSignals = "Mallattoo AI",
+        navHistory = "Seenaa",
+        navSettings = "Qindaa'ina",
+        balance = "Baalaansii",
+        equity = "Ikwiitii",
+        dailyPnl = "Bu'aa/Kasaaraa Guyyaa",
+        totalProfit = "Bu'aa Waliigalaa",
+        openTrades = "Daldaala Banaan",
+        winRate = "Sadarkaa Injifannoo",
+        marketStatus = "Haala Gabaa",
+        connectionLive = "KALLATTIIN",
+        connectionSyncing = "WAL-SIMSIISU",
+        connectionOffline = "ADDAA CITE",
+        autoTrading = "Daldaala Ofumaan",
+        manualBuy = "BITI (BUY)",
+        manualSell = "GURGI (SELL)",
+        closeAll = "Hunda Cufi",
+        emergencyStop = "DHAABBI HATATTAMAA",
+        lotSize = "Hanga Lootii",
+        customLot = "Lootii Filannoo",
+        entryPrice = "Seensa",
+        stopLoss = "Stop Loss",
+        takeProfit = "Take Profit",
+        riskReward = "Balaa / Bu'aa",
+        confidence = "Amanamummaa",
+        disclaimer = "Xiinxala herregaa qofa. Bu'aa ykn sirrummaa mirkaneessuu hin danda'u.",
+        aiFirebaseNotice = "Ibsi AI moodii fakkeenyaa keessaa fayyadama (Firebase hin banamne). Indikeetaroonni hundi kallattiin shallagamu.",
+        brokerNotice = "Daldaalli dhugaa hanga Broker API wabii qabu server nageenya qabutti wal-qabsiifamutti cufamee tura."
+    )
+
+    fun forLanguage(lang: AppLanguage): UiStrings = when (lang) {
+        AppLanguage.ENGLISH -> english
+        AppLanguage.AFAAN_OROMO -> afaanOromo
+    }
+}

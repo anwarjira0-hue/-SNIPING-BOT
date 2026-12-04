@@ -1,0 +1,6 @@
+{
+  "name": "AI Scalping Bot",
+  "description": "Black and gold AI-assisted trading terminal and demo simulator for XAUUSD and BTCUSD with live technical indicators, risk controls, and Gemini market analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
